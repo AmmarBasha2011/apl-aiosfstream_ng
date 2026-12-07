@@ -1,0 +1,20 @@
+{
+  "name": "aiosfstream_ng",
+  "package": "aiosfstream-ng",
+  "version": "1.0.0",
+  "title": "مكتبة aiosfstream_ng — مكتبة aiosfstream_ng للغة APL للغة APL",
+  "description": "مكتبة aiosfstream_ng للغة APL. كلمات عربية للغة APL تلف حزمة aiosfstream_ng.",
+  "entry": "aiosfstream_ng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiosfstream-ng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiosfstream_ng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiosfstream_ng"
+}
