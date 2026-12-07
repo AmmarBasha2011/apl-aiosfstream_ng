@@ -2,7 +2,7 @@
   "name": "aiosfstream_ng",
   "package": "aiosfstream-ng",
   "version": "1.0.0",
-  "title": "مكتبة aiosfstream_ng — مكتبة aiosfstream_ng للغة APL للغة APL",
+  "title": "مكتبة aiosfstream_ng للغة APL",
   "description": "مكتبة aiosfstream_ng للغة APL. كلمات عربية للغة APL تلف حزمة aiosfstream_ng.",
   "entry": "aiosfstream_ng_funcs.py",
   "license": "PSF-2.0",
